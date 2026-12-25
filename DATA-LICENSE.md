@@ -1,0 +1,3 @@
+# Data license
+
+Original editorial text and the original compilation in `docs/terms.json` are offered under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/legalcode.en), to the extent that the project holds applicable rights. Attribution: **Viet Science Terms contributors**, with a link to this repository and the license, and notice of modifications when applicable. Individual facts and ordinary technical terms may not be copyrightable; this notice does not claim ownership of them or license third-party works. Linked sources are references, not redistributed files. Do not infer a license for an external resource from this repository's MIT or CC BY notice.

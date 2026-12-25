@@ -1,0 +1,354 @@
+[
+  {
+    "id": "normal-distribution",
+    "english": "normal distribution",
+    "vietnamese": "phân phối chuẩn",
+    "alternatives": [
+      "phân phối Gauss"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Họ phân phối liên tục có mật độ dạng chuông đối xứng, xác định bởi kỳ vọng và phương sai dương.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "standard-normal-distribution",
+    "english": "standard normal distribution",
+    "vietnamese": "phân phối chuẩn tắc",
+    "alternatives": [
+      "phân phối chuẩn tiêu chuẩn"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Phân phối chuẩn có kỳ vọng bằng 0 và phương sai bằng 1.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "standard-deviation",
+    "english": "standard deviation",
+    "vietnamese": "độ lệch chuẩn",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Căn bậc hai của phương sai; đại lượng đo mức phân tán theo đơn vị gốc.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/sd.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "probability-density-function",
+    "english": "probability density function",
+    "vietnamese": "hàm mật độ xác suất",
+    "alternatives": [
+      "PDF"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Hàm không âm có tích phân trên một miền bằng xác suất biến ngẫu nhiên liên tục rơi vào miền đó.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "probability-distribution",
+    "english": "probability distribution",
+    "vietnamese": "phân phối xác suất",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Quy luật gán xác suất cho các tập giá trị có thể nhận của biến ngẫu nhiên.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Distributions.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "empirical-distribution",
+    "english": "empirical distribution",
+    "vietnamese": "phân phối thực nghiệm",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Phân phối đặt khối lượng 1/n tại mỗi quan sát trong mẫu gồm n quan sát, cộng dồn nếu giá trị trùng nhau.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "joint-distribution",
+    "english": "joint distribution",
+    "vietnamese": "phân phối đồng thời",
+    "alternatives": [
+      "phân phối xác suất đồng thời"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Phân phối của một vector biến ngẫu nhiên, mô tả các biến được xét cùng nhau.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "marginal-distribution",
+    "english": "marginal distribution",
+    "vietnamese": "phân phối biên",
+    "alternatives": [
+      "phân phối xác suất biên"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Phân phối của một hoặc một nhóm thành phần rút ra từ phân phối đồng thời bằng cách loại các thành phần còn lại.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Distributions.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "linear-regression",
+    "english": "linear regression",
+    "vietnamese": "hồi quy tuyến tính",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Mô hình hồi quy biểu diễn kỳ vọng có điều kiện qua tổ hợp tuyến tính theo các hệ số.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "logistic-regression",
+    "english": "logistic regression",
+    "vietnamese": "hồi quy logit",
+    "alternatives": [
+      "hồi quy logistic"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Mô hình cho biến đáp ứng nhị phân, trong đó log tỷ số odds được mô tả bằng hàm của biến giải thích.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html",
+    "origin": "original-editorial",
+    "legacy_match": true,
+    "review": null
+  },
+  {
+    "id": "mean",
+    "english": "mean",
+    "vietnamese": "trung bình",
+    "alternatives": [
+      "giá trị trung bình"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Trong thống kê mô tả, tổng các giá trị chia cho số quan sát; cần phân biệt trung bình mẫu và kỳ vọng tổng thể.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/mean.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "variance",
+    "english": "variance",
+    "vietnamese": "phương sai",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kỳ vọng của bình phương độ lệch khỏi kỳ vọng; phương sai mẫu có cách ước lượng riêng.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/var.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "median",
+    "english": "median",
+    "vietnamese": "trung vị",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Giá trị ở vị trí giữa của phân phối hoặc mẫu đã sắp thứ tự, theo quy ước thích hợp.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/median.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "quantile",
+    "english": "quantile",
+    "vietnamese": "giá trị phân vị",
+    "alternatives": [
+      "phân vị"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Giá trị q xác định mức xác suất tích lũy p; với mẫu hữu hạn có nhiều quy ước nội suy. Không nhầm giá trị q với mức p.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "quantile-level",
+    "english": "quantile level",
+    "vietnamese": "mức phân vị",
+    "alternatives": [
+      "xác suất phân vị"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Mức xác suất p trong khoảng 0 đến 1 dùng để xác định giá trị phân vị tương ứng.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "cumulative-distribution-function",
+    "english": "cumulative distribution function",
+    "vietnamese": "hàm phân phối tích lũy",
+    "alternatives": [
+      "hàm phân phối",
+      "CDF"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Hàm F(x) bằng xác suất biến ngẫu nhiên không vượt quá x.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "empirical-cumulative-distribution-function",
+    "english": "empirical cumulative distribution function",
+    "vietnamese": "hàm phân phối tích lũy thực nghiệm",
+    "alternatives": [
+      "ECDF",
+      "hàm phân phối thực nghiệm"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Tỷ lệ quan sát trong mẫu có giá trị không vượt quá x.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/ecdf.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "histogram",
+    "english": "histogram",
+    "vietnamese": "biểu đồ tần số",
+    "alternatives": [
+      "histogram",
+      "biểu đồ histogram"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Biểu diễn dữ liệu định lượng theo các khoảng; với histogram mật độ, diện tích cột biểu thị tỷ lệ tương ứng.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hist.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "qq-plot",
+    "english": "Q-Q plot",
+    "vietnamese": "biểu đồ Q-Q",
+    "alternatives": [
+      "biểu đồ phân vị–phân vị"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Đặt cạnh nhau các giá trị phân vị ở cùng mức xác suất của hai phân phối để so sánh hình dạng.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/qqnorm.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "pp-plot",
+    "english": "P-P plot",
+    "vietnamese": "biểu đồ P-P",
+    "alternatives": [
+      "biểu đồ xác suất–xác suất"
+    ],
+    "domain": "statistics",
+    "definition_vi": "So sánh xác suất tích lũy của hai phân phối tại cùng các giá trị x.",
+    "status": "proposed",
+    "reference": "https://www.itl.nist.gov/div898/handbook/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "outlier",
+    "english": "outlier",
+    "vietnamese": "điểm dị biệt",
+    "alternatives": [
+      "giá trị ngoại lai",
+      "điểm ngoại lai"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Quan sát khác đáng kể so với phần lớn dữ liệu hoặc kỳ vọng mô hình; không mặc định đó là lỗi đo.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/boxplot.stats.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "confidence-interval",
+    "english": "confidence interval",
+    "vietnamese": "khoảng tin cậy",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Khoảng sinh từ một thủ tục ước lượng có xác suất bao phủ tham số thật theo mức tin cậy đã định, dưới giả thiết áp dụng.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/confint.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "likelihood",
+    "english": "likelihood",
+    "vietnamese": "hàm hợp lý",
+    "alternatives": [
+      "độ hợp lí",
+      "hàm khả năng"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Khi dữ liệu đã cố định, hàm theo tham số tỷ lệ với xác suất hoặc mật độ quan sát dữ liệu dưới mô hình.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/logLik.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  },
+  {
+    "id": "maximum-likelihood-estimation",
+    "english": "maximum likelihood estimation",
+    "vietnamese": "ước lượng hợp lý cực đại",
+    "alternatives": [
+      "ước lượng hợp lí cực đại",
+      "MLE"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Chọn tham số làm hàm hợp lý đạt cực đại nếu nghiệm phù hợp tồn tại.",
+    "status": "proposed",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/optim.html",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null
+  }
+]
