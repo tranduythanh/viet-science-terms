@@ -93,7 +93,7 @@
     "domain": "statistics",
     "definition_vi": "Phân phối của một vector biến ngẫu nhiên, mô tả các biến được xét cùng nhau.",
     "status": "proposed",
-    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson20",
     "origin": "original-editorial",
     "legacy_match": true,
     "review": null
@@ -108,7 +108,7 @@
     "domain": "statistics",
     "definition_vi": "Phân phối của một hoặc một nhóm thành phần rút ra từ phân phối đồng thời bằng cách loại các thành phần còn lại.",
     "status": "proposed",
-    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Distributions.html",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson20",
     "origin": "original-editorial",
     "legacy_match": true,
     "review": null
@@ -134,7 +134,7 @@
       "hồi quy logistic"
     ],
     "domain": "statistics",
-    "definition_vi": "Mô hình cho biến đáp ứng nhị phân, trong đó log tỷ số odds được mô tả bằng hàm của biến giải thích.",
+    "definition_vi": "Trong hồi quy logit nhị phân, log tỷ số odds được biểu diễn bằng tổ hợp tuyến tính theo các hệ số.",
     "status": "proposed",
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html",
     "origin": "original-editorial",
@@ -190,7 +190,7 @@
       "phân vị"
     ],
     "domain": "statistics",
-    "definition_vi": "Giá trị q xác định mức xác suất tích lũy p; với mẫu hữu hạn có nhiều quy ước nội suy. Không nhầm giá trị q với mức p.",
+    "definition_vi": "Với mức xác suất p, một quy ước tổng quát cho giá trị phân vị là inf{x: F(x) ≥ p}; phân vị mẫu có nhiều phương pháp nội suy. Không nhầm giá trị q với mức p.",
     "status": "proposed",
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html",
     "origin": "original-editorial",
@@ -247,10 +247,10 @@
   {
     "id": "histogram",
     "english": "histogram",
-    "vietnamese": "biểu đồ tần số",
+    "vietnamese": "biểu đồ histogram",
     "alternatives": [
       "histogram",
-      "biểu đồ histogram"
+      "biểu đồ tần số theo khoảng"
     ],
     "domain": "statistics",
     "definition_vi": "Biểu diễn dữ liệu định lượng theo các khoảng; với histogram mật độ, diện tích cột biểu thị tỷ lệ tương ứng.",
@@ -285,7 +285,7 @@
     "domain": "statistics",
     "definition_vi": "So sánh xác suất tích lũy của hai phân phối tại cùng các giá trị x.",
     "status": "proposed",
-    "reference": "https://www.itl.nist.gov/div898/handbook/",
+    "reference": "https://www.statsmodels.org/stable/generated/statsmodels.graphics.gofplots.ProbPlot.ppplot.html",
     "origin": "original-editorial",
     "legacy_match": false,
     "review": null
@@ -346,7 +346,7 @@
     "domain": "statistics",
     "definition_vi": "Chọn tham số làm hàm hợp lý đạt cực đại nếu nghiệm phù hợp tồn tại.",
     "status": "proposed",
-    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/optim.html",
+    "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats4/html/mle.html",
     "origin": "original-editorial",
     "legacy_match": false,
     "review": null
