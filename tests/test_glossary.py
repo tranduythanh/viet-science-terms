@@ -41,3 +41,16 @@ class ProvenanceTests(unittest.TestCase):
     def test_sense(self):
         self.assertEqual(glossary.lookup('divergence')[0]['id'],'divergence-sequence')
         self.assertEqual(glossary.lookup('matrix')[0]['vietnamese'],'ma trận')
+
+    def test_usage_references(self):
+        data=glossary.load()
+        entries=[t for t in data if t.get('usage_reference')]
+        self.assertGreaterEqual(len(entries), 90)
+        for t in entries:
+            u=t['usage_reference']
+            self.assertIn(u['source_id'], ('personal-blog','dlbookvn-glossary'))
+            self.assertEqual(u['rights'], 'reference-only')
+            self.assertEqual(t['origin'], 'original-editorial')
+            self.assertTrue(u['url'].startswith('https://'))
+        self.assertEqual(glossary.lookup('gradient descent')[0]['vietnamese'], 'trượt gradient')
+        self.assertEqual(glossary.lookup('Gröbner basis')[0]['vietnamese'], 'cơ sở Gröbner')

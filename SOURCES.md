@@ -19,3 +19,7 @@ For mathematical terminology, consult the 1976 dictionary as a high-priority his
 
 ## V0.1
 Nhóm thuật ngữ được chọn theo nội dung toán cơ bản cần giảng dạy, không theo danh sách hay trật tự trong sách. Chỉ xác minh từng mục ở các trang PDF ghi trong historical_reference; không lưu nguyên dòng mục từ, nghĩa phụ, định nghĩa hoặc bộ sưu tập của sách. reference là tài liệu kiểm chứng nội hàm khoa học. Nhãn tiếng Việt là lựa chọn của dự án, không phải chuẩn bắt buộc. Xem [COPYRIGHT-POLICY.md](COPYRIGHT-POLICY.md).
+
+## V0.2 — thuật ngữ đã dùng
+- [Glossary blog Trần Duy Thanh](https://nzqirc.xyz/glossary/): chọn các khái niệm đã được dùng/giải thích trong blog, viết lại giải nghĩa và giữ lựa chọn thuật ngữ hiện có. Không sao chép văn bản bài viết. Các trường `usage_reference` chỉ ghi bằng chứng cách gọi.
+- [Phụ lục DLBOOKVN](https://dlbookvn.gitlab.io/glossary/): dự án dịch phi lợi nhuận có nhiều tác giả, Trần Duy Thanh là đồng sáng lập. Danh mục gốc công bố tại website lưu trữ; repo nguồn GitLab `dlbookvn/dlbookvn.gitlab.io`. Chọn riêng một số thuật ngữ thông dụng phục vụ nhu cầu học máy, đối chiếu nhãn Anh–Việt; không nhập toàn bộ CSV, không sao chép chú giải hay nội dung dịch của nhóm. Giấy phép MIT trong README chỉ rõ tác giả theme, không xác lập giấy phép cho toàn bộ phụ lục. Việc tái phân phối cả danh mục cần xác nhận quyền của các bên. [Nguyên tác Deep Learning](https://www.deeplearningbook.org/) dùng tham khảo nội hàm, không sao chép văn bản.

@@ -12,7 +12,7 @@
 
 ## Trạng thái và phạm vi
 
-`proposed`: đề xuất, chưa được chuyên gia xác nhận; `reviewed`: đã có chứng cứ và review người thật được ghi lại; `disputed`: đang tranh luận. Không coi cách gọi khác là sai chỉ vì khác lựa chọn của dự án. Dữ liệu V0.1 ưu tiên xác suất, thống kê, đại số tuyến tính, giải tích và tập hợp. Mục historical_reference đã đối chiếu từng thuật ngữ với từ điển 1976; không phải nguyên văn dữ liệu từ điển.
+`proposed`: đề xuất, chưa được chuyên gia xác nhận; `reviewed`: đã có chứng cứ và review người thật được ghi lại; `disputed`: đang tranh luận. Không coi cách gọi khác là sai chỉ vì khác lựa chọn của dự án. Dữ liệu V0.2 bổ sung các thuật ngữ đã dùng trên blog và một số nhãn thông dụng của DLBOOKVN, cùng giải nghĩa độc lập. Xem [nguồn và tình trạng quyền](SOURCES.md). Mục historical_reference đã đối chiếu từng thuật ngữ với từ điển 1976; không phải nguyên văn dữ liệu từ điển.
 
 ## Bản quyền
 

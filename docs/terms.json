@@ -259,7 +259,8 @@
     "vietnamese": "biểu đồ histogram",
     "alternatives": [
       "histogram",
-      "biểu đồ tần số theo khoảng"
+      "biểu đồ tần số theo khoảng",
+      "biểu đồ tần suất"
     ],
     "domain": "statistics",
     "definition_vi": "Biểu diễn dữ liệu định lượng theo các khoảng; với histogram mật độ, diện tích cột biểu thị tỷ lệ tương ứng.",
@@ -276,6 +277,12 @@
       "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
       "consulted": "2026-12-25",
       "rights": "reference-only"
+    },
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "alternate-label-attested",
+      "rights": "reference-only"
     }
   },
   {
@@ -291,7 +298,13 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/qqnorm.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "pp-plot",
@@ -335,7 +348,13 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/confint.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "likelihood",
@@ -376,7 +395,13 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats4/html/mle.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "matrix",
@@ -790,6 +815,12 @@
       "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
       "consulted": "2026-12-25",
       "rights": "reference-only"
+    },
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
     }
   },
   {
@@ -1047,5 +1078,1808 @@
       "rights": "reference-only"
     },
     "usage_note": "Cách gọi dự án chọn trong thống kê hiện nay; sách 1976 dùng cách diễn đạt khác."
+  },
+  {
+    "id": "adverse-selection",
+    "english": "adverse selection",
+    "vietnamese": "lựa chọn nghịch",
+    "alternatives": [],
+    "domain": "economics",
+    "definition_vi": "Thông tin về đặc tính trước giao dịch bị phân bố không đều, có thể khiến nhóm rủi ro cao tham gia nhiều hơn nhóm rủi ro thấp.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "asymmetric-information",
+    "english": "asymmetric information",
+    "vietnamese": "thông tin bất đối xứng",
+    "alternatives": [],
+    "domain": "economics",
+    "definition_vi": "Tình trạng các bên trong một quyết định có mức tiếp cận thông tin liên quan khác nhau.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "marginal-cost",
+    "english": "marginal cost",
+    "vietnamese": "chi phí biên",
+    "alternatives": [],
+    "domain": "economics",
+    "definition_vi": "Mức thay đổi của tổng chi phí khi sản lượng tăng một đơn vị, hoặc đạo hàm theo sản lượng trong mô hình liên tục.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "marginal-revenue",
+    "english": "marginal revenue",
+    "vietnamese": "doanh thu biên",
+    "alternatives": [],
+    "domain": "economics",
+    "definition_vi": "Mức tăng doanh thu ứng với một đơn vị sản lượng bổ sung.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "analytic-function",
+    "english": "analytic function",
+    "vietnamese": "hàm giải tích",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Hàm có biểu diễn bằng chuỗi lũy thừa hội tụ trong một lân cận của mỗi điểm thuộc miền.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "bezout-identity",
+    "english": "Bézout's identity",
+    "vietnamese": "đồng nhất thức Bézout",
+    "alternatives": [],
+    "domain": "algebra",
+    "definition_vi": "Ước chung lớn nhất của hai số nguyên không đồng thời bằng không có thể viết dưới dạng tổ hợp tuyến tính nguyên của chúng.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "bayesian-information-criterion",
+    "english": "Bayesian information criterion",
+    "vietnamese": "tiêu chuẩn thông tin Bayes",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Tiêu chí so sánh mô hình, thường tính bằng âm hai lần log-hợp lý cực đại cộng số tham số nhân logarit cỡ mẫu.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "bootstrap",
+    "english": "bootstrap",
+    "vietnamese": "bootstrap",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Phương pháp dùng các mẫu được sinh lại từ dữ liệu hoặc mô hình ước lượng để nghiên cứu tính biến động của thống kê.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "category",
+    "english": "category",
+    "vietnamese": "phạm trù",
+    "alternatives": [],
+    "domain": "category-theory",
+    "definition_vi": "Hệ gồm các đối tượng, cấu xạ đồng nhất và phép hợp thành cấu xạ có tính kết hợp.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "central-limit-theorem",
+    "english": "central limit theorem",
+    "vietnamese": "định lý giới hạn trung tâm",
+    "alternatives": [],
+    "domain": "probability",
+    "definition_vi": "Nhóm định lý cho điều kiện để tổng các biến ngẫu nhiên sau định tâm và chuẩn hóa hội tụ phân phối về phân phối chuẩn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "change-of-basis",
+    "english": "change of basis",
+    "vietnamese": "đổi cơ sở",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Viết lại tọa độ của cùng một vectơ theo một cơ sở khác.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "contraction-mapping",
+    "english": "contraction mapping",
+    "vietnamese": "ánh xạ co",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Ánh xạ mà khoảng cách giữa hai ảnh không vượt quá k lần khoảng cách giữa hai điểm ban đầu, với một hằng số 0 ≤ k < 1.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "cramer-rao-lower-bound",
+    "english": "Cramér–Rao lower bound",
+    "vietnamese": "chặn dưới Cramér-Rao",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Giới hạn dưới của phương sai một ước lượng không chệch trong mô hình thỏa điều kiện chính quy thích hợp, liên hệ với thông tin Fisher.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "diffeomorphism",
+    "english": "diffeomorphism",
+    "vietnamese": "vi phôi",
+    "alternatives": [],
+    "domain": "geometry",
+    "definition_vi": "Song ánh trơn giữa các đa tạp trơn mà ánh xạ ngược cũng trơn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "decision-tree",
+    "english": "decision tree",
+    "vietnamese": "cây quyết định",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Mô hình phân hoạch đầu vào theo các phép kiểm tra nối tiếp, cho kết quả dự đoán ở nút lá.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "extreme-value-theory",
+    "english": "extreme value theory",
+    "vietnamese": "lý thuyết giá trị cực trị",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Lý thuyết xác suất nghiên cứu giới hạn của cực đại, cực tiểu và các quan sát vượt ngưỡng cao.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "fisher-information",
+    "english": "Fisher information",
+    "vietnamese": "thông tin Fisher",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Trong mô hình chính quy, kỳ vọng bình phương đạo hàm log mật độ theo tham số vô hướng; mô tả thông tin về tham số chứa trong quan sát.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "functor",
+    "english": "functor",
+    "vietnamese": "hàm tử",
+    "alternatives": [],
+    "domain": "category-theory",
+    "definition_vi": "Ánh xạ từ một phạm trù sang phạm trù khác bảo toàn cấu xạ đồng nhất và phép hợp thành.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "gini-impurity",
+    "english": "Gini impurity",
+    "vietnamese": "độ hỗn tạp Gini",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Đại lượng bằng một trừ tổng bình phương xác suất các lớp, dùng để đo mức pha trộn nhãn trong một nút.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "geometric-brownian-motion",
+    "english": "geometric Brownian motion",
+    "vietnamese": "chuyển động Brown hình học",
+    "alternatives": [],
+    "domain": "probability",
+    "definition_vi": "Quá trình dương có dạng hàm mũ của chuyển động Brown cộng thành phần trôi theo thời gian.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "gram-schmidt",
+    "english": "Gram–Schmidt process",
+    "vietnamese": "thuật toán Gram-Schmidt",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Quy trình xây dựng hệ trực giao hoặc trực chuẩn sinh cùng không gian với một hệ vectơ độc lập tuyến tính.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "groebner-basis",
+    "english": "Gröbner basis",
+    "vietnamese": "cơ sở Gröbner",
+    "alternatives": [],
+    "domain": "algebra",
+    "definition_vi": "Tập sinh của một i-đê-an đa thức mà các đơn thức đầu sinh i-đê-an đầu ứng với thứ tự đơn thức đã chọn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "hash-table",
+    "english": "hash table",
+    "vietnamese": "bảng băm",
+    "alternatives": [],
+    "domain": "computer-science",
+    "definition_vi": "Cấu trúc ánh xạ khóa đến vị trí lưu trữ bằng hàm băm và cơ chế xử lý va chạm.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "heavy-tailed-distribution",
+    "english": "heavy-tailed distribution",
+    "vietnamese": "phân phối đuôi dày",
+    "alternatives": [
+      "phân phối đuôi nặng"
+    ],
+    "domain": "probability",
+    "definition_vi": "Phân phối có xác suất ở vùng đuôi suy giảm chậm; định nghĩa chính xác phụ thuộc quy ước về đuôi và phân phối tham chiếu.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "ideal",
+    "english": "ideal",
+    "vietnamese": "i-đê-an",
+    "alternatives": [],
+    "domain": "algebra",
+    "definition_vi": "Nhóm con cộng của vành ổn định dưới phép nhân với các phần tử của vành theo phía thích hợp.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "jensen-inequality",
+    "english": "Jensen's inequality",
+    "vietnamese": "bất đẳng thức Jensen",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Với hàm lồi và đại lượng ngẫu nhiên có các kỳ vọng cần thiết, giá trị hàm tại kỳ vọng không vượt quá kỳ vọng của hàm.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "kernel-linear-map",
+    "english": "kernel",
+    "vietnamese": "hạt nhân",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Tập các vectơ được ánh xạ thành vectơ không bởi một ánh xạ tuyến tính.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "image-linear-map",
+    "english": "image",
+    "vietnamese": "ảnh",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Tập các giá trị mà ánh xạ tuyến tính nhận được trên toàn bộ miền nguồn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "kolmogorov-smirnov-test",
+    "english": "Kolmogorov–Smirnov test",
+    "vietnamese": "kiểm định Kolmogorov-Smirnov",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kiểm định dựa trên khoảng cách lớn nhất giữa các hàm phân phối tích lũy cần so sánh.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "law-of-large-numbers",
+    "english": "law of large numbers",
+    "vietnamese": "luật số lớn",
+    "alternatives": [],
+    "domain": "probability",
+    "definition_vi": "Nhóm định lý nêu điều kiện để trung bình của các quan sát hội tụ về kỳ vọng khi số quan sát tăng.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "likelihood-ratio-test",
+    "english": "likelihood ratio test",
+    "vietnamese": "kiểm định tỷ số hợp lý",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kiểm định so sánh hợp lý tối đa dưới giả thuyết ràng buộc và dưới mô hình tổng quát.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "linear-congruential-generator",
+    "english": "linear congruential generator",
+    "vietnamese": "bộ sinh đồng dư tuyến tính",
+    "alternatives": [],
+    "domain": "computer-science",
+    "definition_vi": "Bộ sinh giả ngẫu nhiên cập nhật trạng thái bằng phép biến đổi affine lấy phần dư theo môđun.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "lipschitz-continuity",
+    "english": "Lipschitz continuity",
+    "vietnamese": "tính liên tục Lipschitz",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Tính chất có một hằng số hữu hạn chặn tỷ số khoảng cách ảnh và khoảng cách đầu vào.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "ljung-box-test",
+    "english": "Ljung–Box test",
+    "vietnamese": "kiểm định Ljung-Box",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kiểm định gộp các hệ số tự tương quan mẫu đến một độ trễ đã chọn nhằm phát hiện phụ thuộc tuyến tính theo thời gian.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "log-return",
+    "english": "log return",
+    "vietnamese": "tỷ suất sinh lời logarit",
+    "alternatives": [],
+    "domain": "finance",
+    "definition_vi": "Logarit tự nhiên của tỷ số giá cuối kỳ và giá đầu kỳ.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "mann-whitney-u-test",
+    "english": "Mann–Whitney U test",
+    "vietnamese": "kiểm định Mann-Whitney U",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kiểm định dựa trên thứ hạng của hai mẫu độc lập, thường dùng để so sánh phân phối.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "mean-excess-plot",
+    "english": "mean excess plot",
+    "vietnamese": "biểu đồ giá trị vượt ngưỡng trung bình",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Đồ thị trung bình của phần vượt quá ngưỡng theo các mức ngưỡng khác nhau.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "mode-statistics",
+    "english": "mode",
+    "vietnamese": "yếu vị",
+    "alternatives": [
+      "mốt"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Giá trị xuất hiện nhiều nhất trong một mẫu; với phân phối, là điểm đạt cực đại của hàm khối xác suất hoặc mật độ.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "monte-carlo-simulation",
+    "english": "Monte Carlo simulation",
+    "vietnamese": "mô phỏng Monte Carlo",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Xấp xỉ đại lượng cần tính bằng các lần lấy mẫu hoặc mô phỏng ngẫu nhiên lặp lại.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "morphism",
+    "english": "morphism",
+    "vietnamese": "cấu xạ",
+    "alternatives": [],
+    "domain": "category-theory",
+    "definition_vi": "Mũi tên có đối tượng nguồn và đích trong một phạm trù, có thể hợp thành với các mũi tên tương thích.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "multiple-dispatch",
+    "english": "multiple dispatch",
+    "vietnamese": "đa phân phối",
+    "alternatives": [],
+    "domain": "computer-science",
+    "definition_vi": "Cơ chế chọn phương thức thực thi căn cứ vào kiểu của nhiều đối số.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "natural-transformation",
+    "english": "natural transformation",
+    "vietnamese": "biến đổi tự nhiên",
+    "alternatives": [],
+    "domain": "category-theory",
+    "definition_vi": "Họ cấu xạ giữa giá trị của hai hàm tử, tương thích với tác động của chúng lên mọi cấu xạ nguồn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "orthogonal-diagonalization",
+    "english": "orthogonal diagonalization",
+    "vietnamese": "chéo hóa trực giao",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Biểu diễn ma trận thành tích của ma trận trực giao, ma trận đường chéo và chuyển vị ma trận trực giao.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "out-of-bag",
+    "english": "out-of-bag",
+    "vietnamese": "out-of-bag",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Những quan sát không được chọn vào mẫu bootstrap đang dùng để huấn luyện một mô hình thành phần.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "overfitting",
+    "english": "overfitting",
+    "vietnamese": "quá khớp",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Hiện tượng mô hình khớp dữ liệu huấn luyện nhưng khả năng dự đoán dữ liệu chưa quan sát bị suy giảm.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only",
+      "also_consulted": "https://dlbookvn.gitlab.io/glossary/"
+    }
+  },
+  {
+    "id": "principal-ideal-domain",
+    "english": "principal ideal domain",
+    "vietnamese": "vành i-đê-an chính",
+    "alternatives": [],
+    "domain": "algebra",
+    "definition_vi": "Miền nguyên giao hoán mà mọi i-đê-an đều do một phần tử sinh ra.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "qr-decomposition",
+    "english": "QR decomposition",
+    "vietnamese": "phân rã QR",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Phân tích ma trận thành tích QR với Q có các cột trực chuẩn và R có dạng tam giác trên (hoặc hình thang trên trong dạng đầy đủ).",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "random-forest",
+    "english": "random forest",
+    "vietnamese": "rừng ngẫu nhiên",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Tập hợp nhiều cây quyết định được xây dựng có yếu tố ngẫu nhiên, kết hợp kết quả để dự đoán.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "random-walk",
+    "english": "random walk",
+    "vietnamese": "bước đi ngẫu nhiên",
+    "alternatives": [],
+    "domain": "probability",
+    "definition_vi": "Quá trình trong đó vị trí sau mỗi bước thay đổi theo một gia số ngẫu nhiên.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "residue-theorem",
+    "english": "residue theorem",
+    "vietnamese": "định lý thặng dư",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Liên hệ tích phân phức dọc đường kín với tổng thặng dư tại các điểm kỳ dị cô lập, có xét số vòng quấn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "rolling-window",
+    "english": "rolling window",
+    "vietnamese": "cửa sổ trượt",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Phương pháp xử lý liên tiếp các đoạn dữ liệu theo thứ tự, với cửa sổ di chuyển qua dãy.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "score-function",
+    "english": "score function",
+    "vietnamese": "score function",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Đạo hàm của log-hợp lý theo tham số, biểu thị hướng thay đổi cục bộ của hợp lý.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "shapiro-wilk-test",
+    "english": "Shapiro–Wilk test",
+    "vietnamese": "kiểm định Shapiro-Wilk",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kiểm định giả thuyết mẫu đến từ một phân phối chuẩn dựa trên thống kê được xây dựng từ các giá trị mẫu đã sắp xếp.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "sobol-sequence",
+    "english": "Sobol sequence",
+    "vietnamese": "chuỗi Sobol",
+    "alternatives": [],
+    "domain": "numerical-analysis",
+    "definition_vi": "Dãy điểm sai lệch thấp được xây dựng để phủ không gian nhiều chiều, thường dùng cho tích phân số.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "sobolev-space",
+    "english": "Sobolev space",
+    "vietnamese": "không gian Sobolev",
+    "alternatives": [],
+    "domain": "analysis",
+    "definition_vi": "Không gian các hàm và đạo hàm yếu đến bậc quy định có tính khả tích theo chuẩn đã chọn.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "stationarity",
+    "english": "stationarity",
+    "vietnamese": "tính dừng",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Tính bất biến theo dịch chuyển thời gian của phân phối hữu hạn chiều, hoặc của các mômen phù hợp theo nghĩa dừng yếu.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "unit-root",
+    "english": "unit root",
+    "vietnamese": "nghiệm đơn vị",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Nghiệm nằm trên đường tròn đơn vị của đa thức đặc trưng trong mô hình chuỗi thời gian; trong kiểm định nghiệm đơn vị thông thường, nghiệm bằng 1 được quan tâm.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "vandermonde-matrix",
+    "english": "Vandermonde matrix",
+    "vietnamese": "ma trận Vandermonde",
+    "alternatives": [],
+    "domain": "linear-algebra",
+    "definition_vi": "Ma trận được lập từ các lũy thừa liên tiếp của một tập các điểm.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "well-ordering-principle",
+    "english": "well-ordering principle",
+    "vietnamese": "nguyên lý thứ tự tốt",
+    "alternatives": [],
+    "domain": "algebra",
+    "definition_vi": "Mọi tập con không rỗng của tập số tự nhiên có một phần tử nhỏ nhất.",
+    "status": "proposed",
+    "reference": "https://nzqirc.xyz/glossary/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "personal-blog",
+      "url": "https://nzqirc.xyz/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "machine-learning",
+    "english": "machine learning",
+    "vietnamese": "học máy",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Lĩnh vực xây dựng thuật toán cải thiện khả năng thực hiện nhiệm vụ bằng thông tin từ dữ liệu.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "deep-learning",
+    "english": "deep learning",
+    "vietnamese": "học sâu",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Nhóm phương pháp học máy dùng nhiều tầng biến đổi để học các biểu diễn và chức năng dự đoán.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "supervised-learning",
+    "english": "supervised learning",
+    "vietnamese": "học có giám sát",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Học từ các cặp đầu vào và đích quan sát nhằm dự đoán đích cho đầu vào mới.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "unsupervised-learning",
+    "english": "unsupervised learning",
+    "vietnamese": "học không giám sát",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Học cấu trúc hay biểu diễn từ dữ liệu không kèm nhãn đích được chỉ định.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "reinforcement-learning",
+    "english": "reinforcement learning",
+    "vietnamese": "học tăng cường",
+    "alternatives": [
+      "học củng cố"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Học cách chọn hành động qua tương tác với môi trường để tối đa hóa tiêu chí phần thưởng tích lũy.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "representation-learning",
+    "english": "representation learning",
+    "vietnamese": "học biểu diễn",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Học phép biến đổi dữ liệu thành dạng biểu diễn có ích cho nhiệm vụ hoặc mô hình.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "feature",
+    "english": "feature",
+    "vietnamese": "đặc trưng",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Biến hoặc giá trị mô tả một khía cạnh của đối tượng đầu vào.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "feature-map",
+    "english": "feature map",
+    "vietnamese": "bản đồ đặc trưng",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Ánh xạ hoặc tập giá trị biểu diễn đặc trưng, thường là các kích hoạt theo vị trí trong mạng tích chập.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "feature-extraction",
+    "english": "feature extraction",
+    "vietnamese": "trích xuất đặc trưng",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Chuyển dữ liệu đầu vào thành các đại lượng biểu diễn thông tin hữu ích.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "feature-selection",
+    "english": "feature selection",
+    "vietnamese": "lựa chọn đặc trưng",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Chọn một tập con các đặc trưng có sẵn cho mục tiêu phân tích hay dự đoán.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "loss-function",
+    "english": "loss function",
+    "vietnamese": "hàm mất mát",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Hàm gán chi phí cho dự đoán hoặc trạng thái mô hình, làm cơ sở cho mục tiêu huấn luyện.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "learning-rate",
+    "english": "learning rate",
+    "vietnamese": "tốc độ học",
+    "alternatives": [],
+    "domain": "optimization",
+    "definition_vi": "Tham số kiểm soát độ lớn bước cập nhật trong thuật toán tối ưu lặp.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "gradient-descent",
+    "english": "gradient descent",
+    "vietnamese": "trượt gradient",
+    "alternatives": [
+      "hạ gradient",
+      "giảm gradient"
+    ],
+    "domain": "optimization",
+    "definition_vi": "Thuật toán lặp cập nhật tham số theo hướng ngược gradient để tìm điểm có giá trị hàm mục tiêu thấp hơn.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "stochastic-gradient-descent",
+    "english": "stochastic gradient descent",
+    "vietnamese": "trượt gradient ngẫu nhiên",
+    "alternatives": [
+      "SGD",
+      "hạ gradient ngẫu nhiên"
+    ],
+    "domain": "optimization",
+    "definition_vi": "Biến thể sử dụng ước lượng gradient từ mẫu hoặc lô dữ liệu ngẫu nhiên ở mỗi bước.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "backpropagation",
+    "english": "backpropagation",
+    "vietnamese": "lan truyền ngược",
+    "alternatives": [
+      "back-propagation"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Tính gradient qua mạng phép tính bằng quy tắc dây chuyền theo thứ tự ngược.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "cross-entropy",
+    "english": "cross entropy",
+    "vietnamese": "entropy chéo",
+    "alternatives": [
+      "cross-entropy"
+    ],
+    "domain": "information-theory",
+    "definition_vi": "Kỳ vọng âm log xác suất dự báo dưới phân phối tham chiếu; thường làm hàm mất mát phân loại.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "decision-boundary",
+    "english": "decision boundary",
+    "vietnamese": "biên quyết định",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Vùng ranh giới trong không gian đầu vào mà dự đoán lớp thay đổi giữa các phía.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "latent-variable",
+    "english": "latent variable",
+    "vietnamese": "biến tiềm ẩn",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Biến trong mô hình không được quan sát trực tiếp nhưng tham gia giải thích dữ liệu quan sát.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "identifiability",
+    "english": "identifiability",
+    "vietnamese": "khả định",
+    "alternatives": [
+      "tính khả định"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Tính chất mà phân phối quan sát xác định duy nhất tham số hoặc đại lượng quan tâm trong mô hình xét.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "nonidentifiability",
+    "english": "nonidentifiability",
+    "vietnamese": "bất khả định",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Tình huống nhiều giá trị tham số hoặc cấu hình khác nhau dẫn tới cùng phân phối quan sát.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "batch-normalization",
+    "english": "batch normalization",
+    "vietnamese": "chuẩn hóa theo lô",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Phép chuẩn hóa kích hoạt dùng thống kê của lô huấn luyện, thường kèm hệ số tỉ lệ và độ dịch có thể học.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "regularization",
+    "english": "regularization",
+    "vietnamese": "cơ chế kiểm soát",
+    "alternatives": [
+      "chính quy hóa",
+      "điều chuẩn"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Biện pháp thay đổi mục tiêu, mô hình hoặc huấn luyện nhằm cải thiện khả năng khái quát hóa hay ổn định nghiệm.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "dropout",
+    "english": "dropout",
+    "vietnamese": "tắt ngẫu nhiên",
+    "alternatives": [
+      "dropout"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Kỹ thuật huấn luyện ngẫu nhiên vô hiệu một phần kích hoạt để giảm sự phụ thuộc giữa các đơn vị.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "convolutional-neural-network",
+    "english": "convolutional neural network",
+    "vietnamese": "mạng tích chập",
+    "alternatives": [
+      "mạng nơ-ron tích chập",
+      "CNN"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Mạng nơ-ron dùng phép tích chập hoặc tương quan chéo với trọng số được chia sẻ theo vị trí.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "recurrent-neural-network",
+    "english": "recurrent neural network",
+    "vietnamese": "mạng neuron truy hồi",
+    "alternatives": [
+      "mạng nơ-ron hồi tiếp",
+      "RNN"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Mạng xử lý chuỗi bằng trạng thái được cập nhật dựa vào đầu vào mới và trạng thái trước.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "autoencoder",
+    "english": "autoencoder",
+    "vietnamese": "bộ tự mã hóa",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Kiến trúc học bộ mã hóa và giải mã nhằm khôi phục đầu vào thông qua một biểu diễn trung gian.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "generative-model",
+    "english": "generative model",
+    "vietnamese": "mô hình sinh mẫu",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Mô hình học cơ chế hoặc phân phối sinh dữ liệu để tạo mẫu hay suy luận về dữ liệu.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "training-set",
+    "english": "training set",
+    "vietnamese": "tập huấn luyện",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Phần dữ liệu dùng trực tiếp để xác định tham số mô hình.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "validation-set",
+    "english": "validation set",
+    "vietnamese": "tập kiểm định",
+    "alternatives": [
+      "tập xác thực"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Phần dữ liệu dành cho chọn mô hình hoặc siêu tham số mà không dùng để khớp trực tiếp tham số mạng.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "bayesian-inference",
+    "english": "Bayesian inference",
+    "vietnamese": "suy diễn Bayes",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Cập nhật phân phối xác suất của đại lượng chưa biết khi có dữ liệu thông qua định lý Bayes.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "variational-inference",
+    "english": "variational inference",
+    "vietnamese": "suy diễn biến phân",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Xấp xỉ phân phối khó tính bằng một họ phân phối dễ xử lý thông qua bài toán tối ưu.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "vanishing-gradient",
+    "english": "vanishing gradient",
+    "vietnamese": "tiêu biến gradient",
+    "alternatives": [
+      "gradient tiêu biến"
+    ],
+    "domain": "machine-learning",
+    "definition_vi": "Gradient truyền về các tầng hoặc bước thời gian sớm có độ lớn rất nhỏ, làm việc học tham số tại đó khó khăn.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "exploding-gradient",
+    "english": "exploding gradient",
+    "vietnamese": "bùng nổ gradient",
+    "alternatives": [],
+    "domain": "machine-learning",
+    "definition_vi": "Hiện tượng gradient có độ lớn tăng mạnh khi truyền qua nhiều phép tính, gây bất ổn cập nhật.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "gradient-clipping",
+    "english": "gradient clipping",
+    "vietnamese": "siết gradient",
+    "alternatives": [
+      "cắt gradient"
+    ],
+    "domain": "optimization",
+    "definition_vi": "Giới hạn độ lớn gradient hoặc các thành phần của nó nhằm kiểm soát bước cập nhật.",
+    "status": "proposed",
+    "reference": "https://www.deeplearningbook.org/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "usage_reference": {
+      "source_id": "dlbookvn-glossary",
+      "url": "https://dlbookvn.gitlab.io/glossary/",
+      "relation": "label-attested",
+      "rights": "reference-only"
+    }
   }
 ]
