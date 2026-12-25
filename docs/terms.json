@@ -167,7 +167,16 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/var.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 441,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "median",
@@ -258,7 +267,16 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hist.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 223,
+      "relation": "historical-usage-differs",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "qq-plot",
@@ -333,7 +351,16 @@
     "reference": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/logLik.html",
     "origin": "original-editorial",
     "legacy_match": false,
-    "review": null
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 261,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
   },
   {
     "id": "maximum-likelihood-estimation",
@@ -350,5 +377,675 @@
     "origin": "original-editorial",
     "legacy_match": false,
     "review": null
+  },
+  {
+    "id": "matrix",
+    "english": "matrix",
+    "vietnamese": "ma trận",
+    "alternatives": [],
+    "domain": "linear algebra",
+    "definition_vi": "Bảng chữ nhật các phần tử có chỉ số hàng và cột; có thể biểu diễn ánh xạ tuyến tính sau khi chọn cơ sở.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 277,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "determinant",
+    "english": "determinant",
+    "vietnamese": "định thức",
+    "alternatives": [],
+    "domain": "linear algebra",
+    "definition_vi": "Đại lượng vô hướng của ma trận vuông; bằng 0 khi và chỉ khi ma trận không khả nghịch.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 115,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "eigenvalue",
+    "english": "eigenvalue",
+    "vietnamese": "giá trị riêng",
+    "alternatives": [
+      "trị riêng",
+      "giá trị đặc trưng"
+    ],
+    "domain": "linear algebra",
+    "definition_vi": "Số λ sao cho tồn tại vectơ v khác 0 thỏa Av=λv đối với toán tử tuyến tính A.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 140,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "vector",
+    "english": "vector",
+    "vietnamese": "vectơ",
+    "alternatives": [
+      "véc-tơ",
+      "vector"
+    ],
+    "domain": "linear algebra",
+    "definition_vi": "Phần tử của không gian vectơ, nơi phép cộng và nhân với vô hướng thỏa các tiên đề tương ứng.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 443,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "matrix-rank",
+    "english": "rank",
+    "vietnamese": "hạng",
+    "alternatives": [
+      "hạng ma trận"
+    ],
+    "domain": "linear algebra",
+    "definition_vi": "Số chiều của không gian ảnh của ánh xạ tuyến tính; với ma trận, bằng số chiều của không gian cột.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 355,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "basis",
+    "english": "basis",
+    "vietnamese": "cơ sở",
+    "alternatives": [],
+    "domain": "linear algebra",
+    "definition_vi": "Một hệ vectơ độc lập tuyến tính và sinh toàn bộ không gian đang xét.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 28,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "dimension",
+    "english": "dimension",
+    "vietnamese": "số chiều",
+    "alternatives": [
+      "chiều"
+    ],
+    "domain": "linear algebra",
+    "definition_vi": "Số phần tử của một cơ sở của không gian vectơ hữu hạn chiều; không dùng cho mọi khái niệm chiều khác.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 123,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "orthogonal",
+    "english": "orthogonal",
+    "vietnamese": "trực giao",
+    "alternatives": [],
+    "domain": "linear algebra",
+    "definition_vi": "Hai vectơ trực giao nếu tích vô hướng của chúng bằng 0 trong không gian có tích vô hướng.",
+    "status": "proposed",
+    "reference": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-videos/",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 315,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "derivative",
+    "english": "derivative",
+    "vietnamese": "đạo hàm",
+    "alternatives": [],
+    "domain": "calculus",
+    "definition_vi": "Giới hạn của tỷ số biến thiên của hàm theo biến đầu vào khi độ tăng tiến tới 0, nếu giới hạn hữu hạn tồn tại.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 113,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "integral",
+    "english": "integral",
+    "vietnamese": "tích phân",
+    "alternatives": [],
+    "domain": "calculus",
+    "definition_vi": "Phép toán tổng hợp đóng góp của hàm trên miền; tích phân Riemann xác định qua giới hạn của tổng theo phân hoạch khi các điều kiện hội tụ thỏa mãn.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 241,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "limit",
+    "english": "limit",
+    "vietnamese": "giới hạn",
+    "alternatives": [],
+    "domain": "calculus",
+    "definition_vi": "Giá trị mà các phần tử hoặc giá trị hàm tiến sát tùy ý theo quá trình đang xét.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 261,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "sequence",
+    "english": "sequence",
+    "vietnamese": "dãy",
+    "alternatives": [
+      "dãy số"
+    ],
+    "domain": "calculus",
+    "definition_vi": "Họ phần tử đánh chỉ số bởi các số tự nhiên; có thể xem như ánh xạ từ tập chỉ số vào một tập đã cho.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 380,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "series",
+    "english": "series",
+    "vietnamese": "chuỗi",
+    "alternatives": [],
+    "domain": "calculus",
+    "definition_vi": "Biểu thức tổng vô hạn của các số hạng; sự hội tụ được xét qua dãy tổng từng phần.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 381,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "convergence",
+    "english": "convergence",
+    "vietnamese": "hội tụ",
+    "alternatives": [
+      "sự hội tụ"
+    ],
+    "domain": "calculus",
+    "definition_vi": "Tính chất của dãy có giới hạn theo không gian và kiểu hội tụ đã xác định.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 82,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "continuity",
+    "english": "continuity",
+    "vietnamese": "tính liên tục",
+    "alternatives": [],
+    "domain": "calculus",
+    "definition_vi": "Tại một điểm trong miền xác định, giá trị hàm phải phù hợp với giới hạn của hàm tại điểm đó khi xét trong miền.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 78,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "divergence-sequence",
+    "english": "divergence",
+    "vietnamese": "phân kỳ",
+    "alternatives": [
+      "sự phân kỳ"
+    ],
+    "domain": "calculus",
+    "definition_vi": "Dãy không có giới hạn hữu hạn trong không gian xét; với chuỗi, xét dãy tổng từng phần. Không nhầm với toán tử divergence trong giải tích vectơ.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-2/pages/5-key-concepts",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 131,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "function",
+    "english": "function",
+    "vietnamese": "hàm số",
+    "alternatives": [
+      "hàm"
+    ],
+    "domain": "mathematics",
+    "definition_vi": "Ánh xạ gán đúng một giá trị trong đối miền cho mỗi phần tử thuộc miền xác định.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/calculus-volume-1/pages/1-1-review-of-functions",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 193,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "set",
+    "english": "set",
+    "vietnamese": "tập hợp",
+    "alternatives": [],
+    "domain": "set theory",
+    "definition_vi": "Đối tượng toán học được xác định bởi các phần tử thuộc nó; thứ tự liệt kê không làm thay đổi tập.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 383,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "subset",
+    "english": "subset",
+    "vietnamese": "tập hợp con",
+    "alternatives": [
+      "tập con"
+    ],
+    "domain": "set theory",
+    "definition_vi": "Tập A là tập con của B nếu mọi phần tử của A cũng thuộc B.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 405,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "intersection",
+    "english": "intersection",
+    "vietnamese": "giao",
+    "alternatives": [],
+    "domain": "set theory",
+    "definition_vi": "Tập các phần tử thuộc đồng thời tất cả các tập đang xét.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 246,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "union",
+    "english": "union",
+    "vietnamese": "hợp",
+    "alternatives": [],
+    "domain": "set theory",
+    "definition_vi": "Tập các phần tử xuất hiện trong ít nhất một tập thuộc họ đang xét.",
+    "status": "proposed",
+    "reference": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 436,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "probability",
+    "english": "probability",
+    "vietnamese": "xác suất",
+    "alternatives": [],
+    "domain": "probability",
+    "definition_vi": "Số từ 0 tới 1 gắn với biến cố bởi độ đo xác suất; toàn không gian mẫu có xác suất 1.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson02",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 339,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "expectation",
+    "english": "expectation",
+    "vietnamese": "kỳ vọng",
+    "alternatives": [
+      "giá trị kỳ vọng"
+    ],
+    "domain": "probability",
+    "definition_vi": "Giá trị trung bình theo phân phối biến ngẫu nhiên khi tích phân xác định được; kỳ vọng hữu hạn thường yêu cầu khả tích.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson08",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 164,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "covariance",
+    "english": "covariance",
+    "vietnamese": "hiệp phương sai",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Kỳ vọng của tích hai độ lệch khỏi kỳ vọng tương ứng, nếu các đại lượng cần thiết tồn tại.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson18",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 93,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "correlation",
+    "english": "correlation",
+    "vietnamese": "tương quan",
+    "alternatives": [],
+    "domain": "statistics",
+    "definition_vi": "Khái niệm mô tả liên hệ giữa các biến; hệ số Pearson chuẩn hóa hiệp phương sai để đo liên hệ tuyến tính.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat414/Lesson18",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 88,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "sample",
+    "english": "sample",
+    "vietnamese": "mẫu",
+    "alternatives": [
+      "mẫu thống kê"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Tập hoặc dãy quan sát thu thập theo thiết kế lấy mẫu để nghiên cứu tổng thể hay quá trình.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson02",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 373,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "estimator",
+    "english": "estimator",
+    "vietnamese": "ước lượng",
+    "alternatives": [
+      "hàm ước lượng"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Hàm dữ liệu mẫu dùng để ước đoán tham số chưa biết; kết quả tính trên dữ liệu cụ thể là giá trị ước lượng.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson02",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 160,
+      "relation": "corroborated",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    }
+  },
+  {
+    "id": "statistical-hypothesis",
+    "english": "hypothesis",
+    "vietnamese": "giả thuyết thống kê",
+    "alternatives": [
+      "giả thuyết"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Phát biểu về phân phối hoặc tham số tổng thể được xem xét bằng thủ tục kiểm định. Phân biệt giả thiết toán học dùng để suy luận.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson09",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 227,
+      "relation": "historical-usage-differs",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    },
+    "usage_note": "Cách gọi dự án chọn trong thống kê hiện nay; sách 1976 dùng cách diễn đạt khác."
+  },
+  {
+    "id": "estimator-bias",
+    "english": "bias",
+    "vietnamese": "độ chệch",
+    "alternatives": [
+      "độ thiên lệch"
+    ],
+    "domain": "statistics",
+    "definition_vi": "Với ước lượng T của tham số θ, độ chệch là E[T] − θ khi kỳ vọng tồn tại; không đồng nhất với mọi loại sai số hệ thống.",
+    "status": "proposed",
+    "reference": "https://online.stat.psu.edu/stat415/Lesson02",
+    "origin": "original-editorial",
+    "legacy_match": false,
+    "review": null,
+    "historical_reference": {
+      "source_id": "math-en-vi-1976",
+      "edition": "2nd edition, 1976",
+      "pdf_page": 29,
+      "relation": "historical-usage-differs",
+      "catalogue": "https://lib.pyu.edu.vn/TraCuuTaiLieuSo2XemChiTiet.aspx?Id=1045",
+      "consulted": "2026-12-25",
+      "rights": "reference-only"
+    },
+    "usage_note": "Cách gọi dự án chọn trong thống kê hiện nay; sách 1976 dùng cách diễn đạt khác."
   }
 ]

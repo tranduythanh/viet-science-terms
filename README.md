@@ -1,6 +1,6 @@
 # Viet Science Terms · Thuật ngữ khoa học Việt–Anh
 
-Kho thuật ngữ mở, có ngữ cảnh và nguồn đối chiếu, dành cho bài giảng, video khoa học, bài viết, bản dịch và phần mềm. Đây là dự án cộng đồng, **không phải tiêu chuẩn quốc gia hay từ điển chính thức**.
+Đây là những cách dịch tiếng Việt do Trần Duy Thanh và cộng đồng dự án đề xuất, lựa chọn theo ngữ cảnh. Ai thấy phù hợp có thể sử dụng, điều chỉnh hoặc góp ý. Kho dành cho bài giảng, video khoa học, bài viết, bản dịch và phần mềm; **không phải tiêu chuẩn quốc gia hay từ điển chính thức**.
 
 ## Bắt đầu
 
@@ -12,8 +12,10 @@ Kho thuật ngữ mở, có ngữ cảnh và nguồn đối chiếu, dành cho b
 
 ## Trạng thái và phạm vi
 
-`proposed`: đề xuất, chưa được chuyên gia xác nhận; `reviewed`: đã có chứng cứ và review người thật được ghi lại; `disputed`: đang tranh luận. Không coi cách gọi khác là sai chỉ vì khác lựa chọn của dự án. Dữ liệu V0 ưu tiên xác suất, thống kê và toán; chưa phải bộ thuật ngữ đầy đủ.
+`proposed`: đề xuất, chưa được chuyên gia xác nhận; `reviewed`: đã có chứng cứ và review người thật được ghi lại; `disputed`: đang tranh luận. Không coi cách gọi khác là sai chỉ vì khác lựa chọn của dự án. Dữ liệu V0.1 ưu tiên xác suất, thống kê, đại số tuyến tính, giải tích và tập hợp. Mục historical_reference đã đối chiếu từng thuật ngữ với từ điển 1976; không phải nguyên văn dữ liệu từ điển.
 
 ## Bản quyền
 
 Mã nguồn mới: MIT, xem [LICENSE](LICENSE). Nội dung tự biên soạn của kho: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), xem [DATA-LICENSE.md](DATA-LICENSE.md). Việc ghi nguồn không đồng nghĩa được phép sao chép. Tài liệu tham khảo vẫn thuộc chủ sở hữu tương ứng; không phân phối lại PDF, bản dịch sách hoặc dataset của bên thứ ba chưa rõ quyền. [Chính sách nguồn](SOURCES.md) và [cách đóng góp](CONTRIBUTING.md).
+
+[Xem chính sách bản quyền](COPYRIGHT-POLICY.md).

@@ -16,3 +16,6 @@ Additional concept references: [Penn State STAT 414, lesson 20](https://online.s
 Optional MCP dependency: [official MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk), MIT. No dependency code is vendored.
 
 For mathematical terminology, consult the 1976 dictionary as a high-priority historical reference, then check contemporary usage and the mathematical definition. Record edition/page for each genuinely consulted term, not a blanket claim of approval. Do not label its translations as a legally mandated or official standard. Age alone does not establish public-domain status.
+
+## V0.1
+Nhóm thuật ngữ được chọn theo nội dung toán cơ bản cần giảng dạy, không theo danh sách hay trật tự trong sách. Chỉ xác minh từng mục ở các trang PDF ghi trong historical_reference; không lưu nguyên dòng mục từ, nghĩa phụ, định nghĩa hoặc bộ sưu tập của sách. reference là tài liệu kiểm chứng nội hàm khoa học. Nhãn tiếng Việt là lựa chọn của dự án, không phải chuẩn bắt buộc. Xem [COPYRIGHT-POLICY.md](COPYRIGHT-POLICY.md).

@@ -25,3 +25,19 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(glossary.check('Một giá trị ngoại lai.')[0]['suggested'], 'điểm dị biệt')
         self.assertFalse(glossary.check('Không có thuật ngữ cần rà.'))
         self.assertFalse(any(t['found']=='CDF' for t in glossary.check('ECDF')))
+
+class ProvenanceTests(unittest.TestCase):
+    def test_historical_references(self):
+        rows=glossary.load()
+        historical=[t for t in rows if 'historical_reference' in t]
+        self.assertEqual(len(historical),32)
+        for t in historical:
+            h=t['historical_reference']
+            self.assertEqual(h['source_id'],'math-en-vi-1976')
+            self.assertTrue(1 <= h['pdf_page'] <= 451)
+            self.assertEqual(h['rights'],'reference-only')
+            self.assertIn(h['relation'], ('corroborated','historical-usage-differs'))
+            self.assertTrue(h['catalogue'].startswith('https://'))
+    def test_sense(self):
+        self.assertEqual(glossary.lookup('divergence')[0]['id'],'divergence-sequence')
+        self.assertEqual(glossary.lookup('matrix')[0]['vietnamese'],'ma trận')
