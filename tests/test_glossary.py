@@ -8,9 +8,11 @@ class GlossaryTests(unittest.TestCase):
         self.assertGreaterEqual(len(data), 20)
         self.assertEqual(len(data), len({t['id'] for t in data}))
         for t in data:
-            for k in ('id','english','vietnamese','domain','definition_vi','status','reference','origin'):
+            for k in ('id','english','vietnamese','domain','status','reference','origin'):
                 self.assertTrue(t[k], (t['id'], k))
             self.assertIn(t['status'], ('proposed','reviewed','disputed'))
+            if t['origin']!='dlbookvn-label': self.assertTrue(t['definition_vi'])
+            else: self.assertIsNone(t['definition_vi'])
             self.assertEqual(urlparse(t['reference']).scheme, 'https')
             if t['status']=='reviewed':
                 self.assertTrue(t['review'])
@@ -54,3 +56,19 @@ class ProvenanceTests(unittest.TestCase):
             self.assertTrue(u['url'].startswith('https://'))
         self.assertEqual(glossary.lookup('gradient descent')[0]['vietnamese'], 'trượt gradient')
         self.assertEqual(glossary.lookup('Gröbner basis')[0]['vietnamese'], 'cơ sở Gröbner')
+
+    def test_dlbookvn_complete(self):
+        rows=glossary.load()
+        ds=[t for t in rows if t.get('dlbookvn_reference')]
+        self.assertEqual(len(ds),622)
+        self.assertEqual({t['dlbookvn_reference']['index'] for t in ds},set(range(1,623)))
+        for t in ds:
+            d=t['dlbookvn_reference']
+            self.assertEqual(t['reference'],'https://dlbookvn.gitlab.io/glossary/')
+            self.assertEqual(d['vietnamese'],t['vietnamese'])
+            self.assertTrue(d['english'])
+            self.assertTrue(d['key'])
+            self.assertIn(t,glossary.lookup(d['english']))
+        self.assertTrue(any(t['vietnamese']=='phát tán' for t in glossary.lookup('broadcasting')))
+        self.assertTrue(any(t['vietnamese']=='khoảng cách Levenshtein' for t in glossary.lookup('Levenshtein distance')))
+        self.assertTrue(any(t['vietnamese']=='mạng tích chập' for t in glossary.lookup('convolutional neural network')))

@@ -12,3 +12,7 @@ Căn cứ: Luật Sở hữu trí tuệ Việt Nam Điều 14 bảo hộ tác ph
 [U.S. Copyright Office FAQ](https://www.copyright.gov/help/faq/faq-protect.html) cũng phân biệt từ/cụm ngắn và sự kiện với cách diễn đạt sáng tạo. Ghi nguồn, phi lợi nhuận hoặc gọi là bản dịch của mình không tự tạo quyền sao chép. Không có số mục hay số từ tự động bảo đảm hợp pháp.
 
 Quyết định: công bố cách gọi phổ thông tự chọn, giải nghĩa mới và dẫn nguồn thư mục; không tái phân phối từ điển 1976 khi chưa xác minh quyền. Không thể bảo đảm tuyệt đối không có tranh chấp.
+
+### 25-12-2026: phạm vi DLBOOKVN
+
+Theo yêu cầu trực tiếp của Trần Duy Thanh, đồng sáng lập DLBOOKVN, V0.3 tái sử dụng đầy đủ cặp nhãn thuật ngữ từ phụ lục dự án, ghi công toàn nhóm và chỉ rõ nguồn từng mục. Không áp dụng giấy phép CC BY/MIT của repo này lên phần tuyển tập DLBOOKVN; không đăng phần chú giải dài hoặc bản dịch sách. Phạm vi ngoại lệ này không áp dụng cho từ điển năm 1976 hay bất kỳ nguồn bên thứ ba nào khác. Xem `DATA-LICENSE.md` về giới hạn quyền tái sử dụng.

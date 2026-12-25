@@ -14,7 +14,7 @@ def load():
     return json.loads(DATA.read_text(encoding='utf-8'))
 
 def labels(term):
-    return [term['id'], term['english'], term['vietnamese'], *term['alternatives']]
+    return [term['id'], term['english'], term['vietnamese'], *term['alternatives'], *term.get('search_aliases', [])]
 
 def lookup(query):
     q = normalize(query)
